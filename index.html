@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Botão para alternar entre Dark e Light Mode -->
+    <button id="theme-toggle" title="Alternar Tema">🌙</button>
+    <main class="conteudo-principal">
+        <!-- Título principal da página -->
+        <h1>Quem está assistindo?</h1>
+        <!-- Lista de perfis disponíveis -->
+        <ul class="lista-perfis">
+            <!-- Perfil 1 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil" onclick="selectProfile(this)">
+                    <figure class="avatar-container">
+                        <!-- Imagem do avatar do perfil -->
+                        <img src="assets/perfil1.jpg" alt="Um retrato circular em plano fechado, em estilo pintura digital sofisticada, da moça com cabelos auburn escuros vista em image_9.png. Ela está sorrindo suavemente, olhando diretamente para a câmera, com a mão esquerda levemente levantada perto do rosto. Ela veste a blusa tomara que caia preta. Seu colar de mariposa delicada e as tatuagens de texto e beijos escura no braço estão renderizados com alto detalhe. O fundo dentro do círculo é um bokeh suave de luzes difusas e texturas abstratas em tons de veludo e madeira, com as palavras 'ESTILO' (Style), 'ÚNICO' (Unique) e 'AUTÊNTICO' (Authentic) integradas sutilmente na iluminação suave, como elementos artísticos. A iluminação é difusa e lisonjeira, criando profundidade e um ar de galeria de arte. A imagem é limpa e polida." width="128" height="128">
+                        <!-- Nome do perfil -->
+                        <figcaption>Giselle</figcaption>
+                    </figure>
+                </a>
+            </li>
+            <!-- Perfil 2 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil" onclick="selectProfile(this)">
+                    <figure class="avatar-container">
+                        <img src="assets/perfil5.jpg" alt="Avatar estilizado de uma mulher jovem com cabelos loiros ondulados, vestindo uma armadura tecnológica prateada com detalhes em neon rosa, em um cenário futurista com luzes brilhantes ao fundo." width="128" height="128">
+                        <figcaption>Thiago</figcaption>
+                    </figure>
+                </a>
+            </li>
+            <!-- Perfil 3 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil" onclick="selectProfile(this)">
+                    <figure class="avatar-container">
+                        <img src="assets/perfil3.jpg" alt="Avatar de Thamiris" width="128" height="128">
+                        <figcaption>Thamiris</figcaption>
+                    </figure>
+                </a>
+            </li>
+            <!-- Perfil 4 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil" onclick="selectProfile(this)">
+                    <figure class="avatar-container">
+                        <img src="assets/perfil4.jpg" alt="Avatar de Vini" width="128" height="128">
+                        <figcaption>Vini</figcaption>
+                    </figure>
+                </a>
+            </li>
+        </ul>
+    </main>
+    <!-- Script para alternar o tema do site -->
+    <script src="js/index.js"></script>
+</body>
+
+</html>
